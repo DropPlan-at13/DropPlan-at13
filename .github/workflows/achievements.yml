@@ -1,0 +1,40 @@
+name: Update GitHub Achievements
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # every day at 07:47 IST
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - "scripts/update_achievements.py"
+      - ".github/workflows/achievements.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh achievements in README
+        env:
+          GH_USER: ${{ github.repository_owner }}
+        run: python scripts/update_achievements.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update GitHub achievements"
+          git push
