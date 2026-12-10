@@ -207,6 +207,14 @@
   <img width="90%" src="https://raw.githubusercontent.com/DropPlan-at13/DropPlan-at13/output/snake.svg" alt="Contribution Snake"/>
 </div>
 
+## 🎖️ GitHub Achievements
+
+<div align="center">
+<!-- ACHIEVEMENTS:START -->
+<sub>Achievements will appear here automatically after the "Update GitHub Achievements" workflow runs.</sub>
+<!-- ACHIEVEMENTS:END -->
+</div>
+
 ## 🏆 Achievement Badges
 
 <div align="center">
