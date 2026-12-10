@@ -211,7 +211,11 @@
 
 <div align="center">
 <!-- ACHIEVEMENTS:START -->
-<sub>Achievements will appear here automatically after the "Update GitHub Achievements" workflow runs.</sub>
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/DropPlan-at13?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="YOLO" title="YOLO"/></a><br/><sub>YOLO</sub></td>
+  </tr>
+</table>
 <!-- ACHIEVEMENTS:END -->
 </div>
 
